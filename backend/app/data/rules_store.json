@@ -1,0 +1,15 @@
+[
+  {
+    "id": "R1",
+    "action": "approve",
+    "description": "Auto-approve expenses under $500 for Sales",
+    "department": "sales",
+    "max_amount": 500
+  },
+  {
+    "id": "R2",
+    "action": "escalate",
+    "description": "Escalate expenses above $2000",
+    "min_amount": 2000
+  }
+]

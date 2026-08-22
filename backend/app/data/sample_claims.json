@@ -1,0 +1,23 @@
+[
+  {
+    "id": "C1",
+    "employee": "Asha",
+    "department": "Sales",
+    "amount": 300,
+    "description": "Client lunch"
+  },
+  {
+    "id": "C2",
+    "employee": "Ravi",
+    "department": "Sales",
+    "amount": 1200,
+    "description": "Travel expense"
+  },
+  {
+    "id": "C3",
+    "employee": "Maya",
+    "department": "Finance",
+    "amount": 2500,
+    "description": "Software purchase"
+  }
+]
