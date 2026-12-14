@@ -1,0 +1,45 @@
+Install Git
+sudo dnf update -y
+sudo dnf install git -y
+git --version
+which git
+
+ Install Java 21
+sudo dnf install java-21-amazon-corretto-devel -y
+java -version
+javac -version
+which java
+dirname $(dirname $(readlink -f $(which javac)))
+
+ Install Maven
+sudo dnf install maven -y
+mvn -version
+which mvn
+
+ Install Jenkins
+sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/rpm-stable/jenkins.repo
+sudo rpm --import https://pkg.jenkins.io/rpm-stable/jenkins.io-2026.key
+sudo dnf upgrade -y
+sudo dnf install jenkins -y
+sudo systemctl enable jenkins
+sudo systemctl start jenkins
+sudo systemctl status jenkins
+
+ Get Jenkins Password
+sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+
+ Install and Configure Tomcat
+cd ~
+pwd
+tar xvzf apache-tomcat-10.1.40.tar.gz
+cd apache-tomcat-10.1.40/bin
+./startup.sh
+Change the port:
+cd ~/apache-tomcat-10.1.40/conf
+nano server.xml
+Change:
+8080 → 8090
+Then restart:
+cd ~/apache-tomcat-10.1.40/bin
+./shutdown.sh
+./startup.sh
