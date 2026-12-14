@@ -1,0 +1,34 @@
+sudo su -
+
+mkdir -p /opt/mytomcat4-build
+
+cd /opt/mytomcat4-build
+
+vi Dokcerfile
+
+sudo su -
+mkdir -p /opt/mytomcat4-build
+cd /opt/mytomcat4-build
+vi Dockerfile
+
+press i and type
+FROM tomcat:latest
+RUN cp -R /usr/local/tomcat/webapps.dist/* /usr/local/tomcat/webapps
+
+now press esc and type :wq
+
+/opt/mytomcat4-build
+
+vi Dockerfile
+
+cat Dockerfile
+
+docker build -t mytomcat5 .
+
+docker images
+
+docker run -d --name mytomcat5 -p 8080:8080 mytomcat5
+
+docker ps
+
+Open browser and type http:// ip adress:8080
