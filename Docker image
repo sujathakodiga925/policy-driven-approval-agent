@@ -1,0 +1,44 @@
+sudo dnf install docker -y
+
+sudo systemctl start docker
+
+sudo systemctl enable docker
+
+docker --version
+
+docker pull tomcat:10.1
+
+docker images
+
+sudo su -
+
+docker images
+
+docker pull tomcat
+
+ docker images
+
+docker run -d --name mytomcat3 -p 8080:8080 tomcat
+
+docker ps
+
+(Change port number to 8080 in edit inbounded rules)
+Browser http:// ippudu adress:8080
+
+docker start mytomcat3
+
+docker exec -it mytomcat3 /bin/bash
+
+ll
+
+cd webapps.dist/
+
+ll
+
+cp -R * ../webapps
+
+cd ..
+
+Exit 
+
+Finally check the browser the tomcat image is appeared
